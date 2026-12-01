@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DataCraft BCN | Continuidad Operativa y Respaldo para Pymes</title>
+  <meta name="description" content="Protección de continuidad de negocio, copias de seguridad externas y cumplimiento técnico para pymes en Barcelona y España sin interferir con tu soporte actual.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://datacraftstudiobcn.com/">
+
+  <!-- Open Graph / Compartición B2B -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:site_name" content="DataCraft BCN">
+  <meta property="og:title" content="DataCraft BCN | Continuidad Operativa y Respaldo para Pymes">
+  <meta property="og:description" content="Evita paradas por incidentes, protege la información de tu empresa fuera del correo y responde a requisitos de clientes o aseguradoras.">
+  <meta property="og:url" content="https://datacraftstudiobcn.com/">
+
+  <!-- Seguridad básica en HTML estático (complementar con cabeceras HTTP en CDN/hosting) -->
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; script-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self' https://calendar.google.com https://calendar.app.google; upgrade-insecure-requests;">
+
+  <style>
+    :root {
+      --bg: #0c1117;
+      --surface: #141c24;
+      --surface-alt: #1b2530;
+      --text: #f3f6f9;
+      --muted: #b4c0cc;
+      --accent: #38bdf8;
+      --accent-ink: #06131a;
+      --border: #283544;
+      --ok: #34d399;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 1020px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    header {
+      border-bottom: 1px solid var(--border);
+      background-color: rgba(12, 17, 23, 0.92);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 16px 0;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      font-weight: 700;
+      font-size: 1.1rem;
+      letter-spacing: 0.02em;
+      color: var(--text);
+      text-decoration: none;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .nav-links a {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 0.95rem;
+    }
+
+    .nav-links a:hover,
+    .nav-links a:focus-visible {
+      color: var(--text);
+    }
+
+    .btn {
+      display: inline-block;
+      background-color: var(--accent);
+      color: var(--accent-ink);
+      font-weight: 700;
+      text-decoration: none;
+      padding: 12px 20px;
+      border-radius: 8px;
+      border: 1px solid transparent;
+      font-size: 0.98rem;
+    }
+
+    .btn:hover,
+    .btn:focus-visible {
+      filter: brightness(1.06);
+    }
+
+    .btn-secondary {
+      background-color: transparent;
+      color: var(--text);
+      border-color: var(--border);
+      font-weight: 600;
+    }
+
+    .hero {
+      padding: 68px 0 52px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--ok);
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      font-size: clamp(2rem, 4.2vw, 3.1rem);
+      line-height: 1.15;
+      margin: 0 0 18px;
+      max-width: 22ch;
+    }
+
+    .lead {
+      font-size: 1.12rem;
+      color: var(--muted);
+      max-width: 62ch;
+      margin: 0 0 28px;
+    }
+
+    .actions {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    section {
+      padding: 56px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    h2 {
+      font-size: clamp(1.45rem, 2.6vw, 2rem);
+      margin: 0 0 14px;
+    }
+
+    .section-intro {
+      color: var(--muted);
+      max-width: 64ch;
+      margin: 0 0 32px;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 24px;
+    }
+
+    .card h3 {
+      margin: 0 0 10px;
+      font-size: 1.12rem;
+    }
+
+    .card p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.96rem;
+    }
+
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 18px;
+      counter-reset: step;
+    }
+
+    .step {
+      background-color: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 22px;
+      position: relative;
+    }
+
+    .step::before {
+      counter-increment: step;
+      content: "0" counter(step);
+      display: block;
+      font-weight: 700;
+      color: var(--accent);
+      font-size: 0.9rem;
+      margin-bottom: 8px;
+    }
+
+    .cta-box {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 36px 28px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+
+    .cta-box p {
+      margin: 6px 0 0;
+      color: var(--muted);
+      max-width: 54ch;
+    }
+
+    footer {
+      padding: 32px 0;
+      color: var(--muted);
+      font-size: 0.9rem;
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    footer a {
+      color: var(--muted);
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      color: var(--text);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="https://datacraftstudiobcn.com/">DataCraft BCN</a>
+      <nav class="nav-links" aria-label="Navegación principal">
+        <a href="#riesgos">Riesgos habituales</a>
+        <a href="#modelo">Cómo trabajamos</a>
+        <a href="#diagnostico">Diagnóstico</a>
+        <a class="btn" href="https://calendar.app.google/iHzXXgLkDcmQyFJWA" target="_blank" rel="noopener noreferrer">Reservar 15 min</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <span class="eyebrow">Barcelona · Continuidad y Cumplimiento para Pymes</span>
+        <h1>Tu empresa operativa y protegida sin cambiar tu soporte actual</h1>
+        <p class="lead">
+          Ayudamos a pymes de 5 a 30 empleados a blindar el acceso a su correo y archivos, mantener respaldos externos no alterables y responder con orden ante incidencias, clientes exigentes o aseguradoras.
+        </p>
+        <div class="actions">
+          <a class="btn" href="TU_ENLACE_GOOGLE_CALENDAR" target="_blank" rel="noopener noreferrer">Solicitar diagnóstico de 15 minutos</a>
+          <a class="btn btn-secondary" href="#modelo">Ver cómo funciona</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="riesgos">
+      <div class="container">
+        <h2>Por qué fallan muchas pymes cuando llega el problema</h2>
+        <p class="section-intro">
+          Tener correo en la nube o un técnico para el día a día no garantiza continuidad si una cuenta queda comprometida, se borran datos por error o un cliente solicita evidencias de seguridad.
+        </p>
+        <div class="grid-3">
+          <article class="card">
+            <h3>Falsa sensación de respaldo</h3>
+            <p>Sincronizar archivos en la nube o depender de papeleras temporales no protege frente a borrados prolongados ni bloqueos masivos de información.</p>
+          </article>
+          <article class="card">
+            <h3>Cuentas y accesos expuestos</h3>
+            <p>Una sola contraseña reutilizada, un acceso sin doble verificación o un reenvío de correo no detectado bastan para suplantar identidades o frenar la operativa.</p>
+          </article>
+          <article class="card">
+            <h3>Falta de respuesta en 72 horas</h3>
+            <p>Ante una brecha o incidencia grave, improvisar cuesta horas críticas y complica la respuesta ante normativas de protección de datos o pólizas de ciberriesgo.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="modelo">
+      <div class="container">
+        <h2>Un complemento claro que convive con tu informático</h2>
+        <p class="section-intro">
+          No sustituimos el soporte diario de equipos ni entramos en conflicto con quien ya atiende vuestra oficina: aportamos control, respaldo externo y documentación lista para auditorías.
+        </p>
+        <div class="steps">
+          <article class="step">
+            <h3>Revisión inicial enfocada</h3>
+            <p>Detectamos puntos débiles en accesos, correo, permisos de archivos y respaldo en una sesión breve y sin interrumpir el trabajo.</p>
+          </article>
+          <article class="step">
+            <h3>Blindaje y copia externa</h3>
+            <p>Reforzamos el acceso de usuarios, cerramos brechas visibles y configuramos copias externas protegidas frente a modificaciones o borrados.</p>
+          </article>
+          <article class="step">
+            <h3>Protocolo de 72 horas</h3>
+            <p>Dejamos definido por escrito qué hacer, quién actúa y qué evidencias reunir en cada tramo si ocurre un incidente.</p>
+          </article>
+          <article class="step">
+            <h3>Supervisión continua</h3>
+            <p>Comprobamos de forma periódica el estado de los respaldos y alertas clave para mantener la tranquilidad operativa mes a mes.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="diagnostico">
+      <div class="container">
+        <div class="cta-box">
+          <div>
+            <h2>Diagnóstico inicial de 15 minutos</h2>
+            <p>
+              Revisamos juntos los puntos críticos de continuidad y cumplimiento de tu empresa y te indicamos qué conviene corregir primero.
+            </p>
+          </div>
+          <a class="btn" href="TU_ENLACE_GOOGLE_CALENDAR" target="_blank" rel="noopener noreferrer">Elegir horario en agenda</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container" style="display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap; width:100%;">
+      <span>© 2026 DataCraft BCN · datacraftstudiobcn.com</span>
+      <span>Contacto: <a href="mailto:admin@datacraftstudiobcn.com">admin@datacraftstudiobcn.com</a></span>
+    </div>
+  </footer>
+</body>
+</html>
